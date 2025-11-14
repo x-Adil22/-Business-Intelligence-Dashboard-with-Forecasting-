@@ -78,5 +78,5 @@ The API reference is available at [https://via.placeholder.com/api-reference](ht
 
 👤 Author
 -------
-The project was created by [Your Name](https://github.com/your-username)
+The project was created by [Adil Mansoori](https://github.com/your-username)
 
